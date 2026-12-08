@@ -1,4 +1,4 @@
-# Kafka Connect course repository
+# Kafka Connect configurations in Java with Maven Repository
 
 This repository is a collection of local Kafka Connect exercises, not a
 production-ready connector implementation. The connectors are supplied by
